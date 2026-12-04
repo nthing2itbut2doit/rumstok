@@ -11,3 +11,10 @@
 /* v0.7.2: preserve two intentional hero headline lines on desktop */
 @media(min-width:721px){.home-hero .hero-copy{max-width:100%;width:100%}.home-hero .hero-copy h1{font-size:clamp(2.65rem,4.35vw,4.3rem);letter-spacing:-.047em;white-space:nowrap}.home-hero .hero-copy p{max-width:650px}}
 @media(max-width:720px){.home-hero .hero-copy h1{white-space:normal}}
+
+/* v0.7.3 portfolio addition */
+.ee-intro{margin:0}.ee-intro .editorial-media img{width:auto;max-width:100%;margin:auto;padding:0}.ee-feature{padding:clamp(20px,3vw,36px);margin-bottom:20px}.ee-feature p{max-width:780px}.ee-feature figure{margin:20px 0 0}.ee-feature img{width:100%;height:auto}.ee-feature figure a{display:block;cursor:zoom-in}.ee-feature figcaption{font-size:.75rem;color:var(--stone);margin-top:10px}
+@media(min-width:951px){.client-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.client-card{padding:25px}}
+
+/* v0.7.5 case study screenshots */
+.ee-feature img{height:auto;object-fit:contain}.ee-feature.portrait-shot figure{max-width:560px;margin-inline:auto}.ee-feature figure a:focus-visible{outline:2px solid var(--sage);outline-offset:4px}.ee-case .detail-flow{margin-top:30px}
